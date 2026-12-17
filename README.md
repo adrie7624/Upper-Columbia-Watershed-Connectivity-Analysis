@@ -1,4 +1,4 @@
-# Upper Columbia Watershed Analysis
+# Upper Columbia Watershed Length Analysis
 
 # Overview
 This project used digital elevation data and hydrographic datasets to evaluate watershed-scale hydrologic connectivity across the Upper Columbia region in Montana.
