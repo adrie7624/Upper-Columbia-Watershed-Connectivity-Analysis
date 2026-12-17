@@ -55,7 +55,7 @@ The analysis produced two watershed-level maps illustrating the outputs of the h
    - Calculated mean downstream flow lengths for HU12 watersheds using DEM-derived flow direction and flow length.
    - Values ranged from approximately 0.3 to 826.8 km.
    - Results were visualized using graduated colors to represent differences between watersheds.
-<img width="3300" height="2550" alt="Mean Flow Length Map" src="https://github.com/user-attachments/assets/c6e8e8c2-0923-4c67-a3c3-ddf2bad7da07" />
+<img width="3300" height="2550" alt="MeanFlowLength" src="https://github.com/user-attachments/assets/a90dd29f-8277-4fa3-8344-06a3fcd8e224" />
 
 
 2. Total Stream Length
