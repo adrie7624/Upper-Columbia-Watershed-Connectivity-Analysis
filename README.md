@@ -44,9 +44,9 @@ The study area consists of HU12 watersheds located within the Upper Columbia reg
    - Used Summarize Within to calculate cumulative stream length by watershed.
    - Joined total stream-length values to HU12 watershed polygons.
 3. ArcPy Automation
-  - The geoprocessing workflows were also reproduced through Python and ArcPy automation.
+   - The geoprocessing workflows were also reproduced through Python and ArcPy automation.
 
-  - This component provides hands-on practice translating manual GIS procedures into scripted workflows for repeatable spatial analysis.
+   - This component provides hands-on practice translating manual GIS procedures into scripted workflows for repeatable spatial analysis.
 
 # Resulting Maps
 The analysis produced two watershed-level maps illustrating the outputs of the hydrologic geoprocessing workflows.
